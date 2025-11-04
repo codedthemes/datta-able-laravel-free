@@ -15,7 +15,7 @@ class UsersTableSeeder extends Seeder
      */
     public function run()
     {
-        DB::table('users')->insert([
+        DB::table('laravel_users')->insert([
             'name' => 'Admin Admin',
             'email' => 'demo@codedthemes.com',
             'email_verified_at' => now(),

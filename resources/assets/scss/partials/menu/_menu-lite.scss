@@ -203,13 +203,13 @@
         }
     }
 
-    .mr-auto {
+    .me-auto {
         .dropdown-menu {
             margin-left: -20px;
         }
     }
 
-    .ml-auto {
+    .ms-auto {
         float: right;
 
         .dropdown-menu {
@@ -235,7 +235,7 @@
             }
 
             .search-btn {
-                border-radius: 50%;
+                border-radius: 50% !important;
                 padding: 0;
                 background: transparent;
                 border-color: transparent;
@@ -322,11 +322,6 @@
             margin-top: -6px;
             min-width: 290px;
 
-            &.show {
-                &:before {
-                    display: none;
-                }
-            }
 
             li {
                 line-height: 1.2;
@@ -366,7 +361,6 @@
             width: 350px;
             padding: 0;
             line-height: 1.4;
-            overflow: hidden;
 
             .noti-head {
                 border-bottom: 1px solid #f1f1f1;
@@ -589,7 +583,7 @@
 
 .pcoded-navbar {
     display: block;
-    z-index: 1029;
+    z-index: 1071;
     position: fixed;
     transition: all 0.1s ease-in-out;
     box-shadow: 1px 0 20px 0 rgb(63, 77, 103);
@@ -720,6 +714,9 @@
                 display: block;
                 border-radius: 0;
                 position: relative;
+                &:focus {
+                    color: inherit;
+                }
 
                 .pcoded-mtext {
                     position: relative;
@@ -1634,7 +1631,7 @@
 
     .pcoded-navbar {
         margin-left: -#{$Menu-width};
-        position: absolute;
+        // position: absolute;
         height: 100%;
         box-shadow: none;
 
@@ -1668,6 +1665,9 @@
 @media only screen and (max-width: 575px) {
     .pcoded-header {
         .navbar-nav {
+            li {
+                padding: 0 8px;
+            }
             > li:first-child {
                 padding-left: 0;
             }
@@ -1677,7 +1677,7 @@
             }
         }
 
-        .navbar-nav.mr-auto {
+        .navbar-nav.me-auto {
             // display: none;
             li {
                 display: none;
@@ -1708,14 +1708,6 @@
 
             .notification {
                 width: 100%;
-            }
-
-            .dropdown-menu {
-                width: 95%;
-                margin-left: auto;
-                margin-right: auto;
-                left: 0;
-                right: 0;
             }
         }
     }
@@ -2717,10 +2709,6 @@ body {
         .horizontal-dasktop {
             display: none;
         }
-
-        .horizontal-mobile {
-            display: inline-block;
-        }
     }
 }
 
@@ -2728,10 +2716,6 @@ body {
     @media only screen and (max-width: 992px) {
         .horizontal-dasktop {
             display: none;
-        }
-
-        .horizontal-mobile {
-            display: inline-block;
         }
     }
 }
@@ -3215,7 +3199,6 @@ body {
 /* ====== [ menu static end ] ======== */
 /* ====== [Boxc start ] ======== */
 body.box-layout {
-    position: static;
 
     .pcoded-header {
         position: relative;
@@ -3651,7 +3634,7 @@ body {
     $i: index($color-menu-name, $value);
 
     .nav-link {
-        &.active.h-#{$value} {
+        &.active.h-#{"" + $value} {
             background: nth($color-menu-color,$i) !important;
         }
     }
@@ -4087,7 +4070,7 @@ body.layout-8 {
         @each $value in $color-active-name {
             $i: index($color-active-name, $value);
 
-            &.active-#{$value} {
+            &.active-#{"" + $value} {
                 .pcoded-inner-navbar {
                     > li {
                         &.active,

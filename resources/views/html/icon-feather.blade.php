@@ -91,21 +91,21 @@
 
     for (var i = 0, l = iconlist.length; i < l; i++) {
         $('#icon-wrapper').append(
-            '<div class="i-block" data-clipboard-text="feather ' + iconlist[i] + '" data-filter="' + iconlist[i] + '"  data-toggle="tooltip" title="' + iconlist[i] + '">' +
-            '<i class="feather ' + iconlist[i] + '"></i>' +
+            '<div class="i-block" data-clipboard-text="feather ' + iconlist[i] + '" data-filter="' + iconlist[i] + '" container="body"  data-bs-toggle="tooltip" title="' + iconlist[i] + '">' +
+            '<i class="feather text-light ' + iconlist[i] + '"></i>' +
             '</div>');
     }
     $(window).on('load', function() {
         var iclp = new Clipboard('.i-block');
         iclp.on('success', function(e) {
-            $(e.trigger).append("<span class='ic-badge badge badge-success'>copied</span>");
+            $(e.trigger).append("<span class='ic-badge badge text-bg-success'>copied</span>");
             setTimeout(function() {
                 $('.i-block').children('.ic-badge').remove();
             }, 3000);
         });
 
         iclp.on('error', function(e) {
-            $(e.trigger).append("<span class='ic-badge badge badge-danger'>Error</span>");
+            $(e.trigger).append("<span class='ic-badge badge text-bg-danger'>Error</span>");
             setTimeout(function() {
                 $('.i-block').children('.ic-badge').remove();
             }, 3000);
@@ -130,7 +130,6 @@
         });
     });
 </script>
-@include('html.layouts.footer-bottom-link')
 
 </body>
 

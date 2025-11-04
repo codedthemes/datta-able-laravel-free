@@ -29,8 +29,8 @@
                                                 <h3 class="f-w-300 d-flex align-items-center m-b-0"><i class="feather icon-arrow-up text-c-green f-30 m-r-10"></i>$249.95</h3>
                                             </div>
 
-                                            <div class="col-3 text-right">
-                                                <p class="m-b-0">67%</p>
+                                            <div class="col-3 text-end">
+                                                <p class="m-b-0 text-light">67%</p>
                                             </div>
                                         </div>
                                         <div class="progress m-t-30" style="height: 7px;">
@@ -50,8 +50,8 @@
                                             <div class="col-9">
                                                 <h3 class="f-w-300 d-flex align-items-center  m-b-0"><i class="feather icon-arrow-down text-c-red f-30 m-r-10"></i>$2.942.32</h3>
                                             </div>
-                                            <div class="col-3 text-right">
-                                                <p class="m-b-0">36%</p>
+                                            <div class="col-3 text-end">
+                                                <p class="m-b-0 text-light">36%</p>
                                             </div>
                                         </div>
                                         <div class="progress m-t-30" style="height: 7px;">
@@ -71,8 +71,8 @@
                                             <div class="col-9">
                                                 <h3 class="f-w-300 d-flex align-items-center  m-b-0"><i class="feather icon-arrow-up text-c-green f-30 m-r-10"></i>$8.638.32</h3>
                                             </div>
-                                            <div class="col-3 text-right">
-                                                <p class="m-b-0">80%</p>
+                                            <div class="col-3 text-end">
+                                                <p class="m-b-0 text-light">80%</p>
                                             </div>
                                         </div>
                                         <div class="progress m-t-30" style="height: 7px;">
@@ -90,10 +90,10 @@
                                         <h5>Users From United States</h5>
                                         <div class="card-header-right">
                                             <div class="btn-group card-option">
-                                                <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                                     <i class="feather icon-more-horizontal"></i>
                                                 </button>
-                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-right">
+                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-end">
                                                     <li class="dropdown-item full-card"><a href="#!"><span><i class="feather icon-maximize"></i> maximize</span><span style="display:none"><i class="feather icon-minimize"></i> Restore</span></a></li>
                                                     <li class="dropdown-item minimize-card"><a href="#!"><span><i class="feather icon-minus"></i> collapse</span><span style="display:none"><i class="feather icon-plus"></i> expand</span></a></li>
                                                     <li class="dropdown-item reload-card"><a href="#!"><i class="feather icon-refresh-cw"></i> reload</a></li>
@@ -131,7 +131,7 @@
                                             </div>
                                             <div class="col">
                                                 <h3 class="f-w-300">235</h3>
-                                                <span class="d-block text-uppercase">TOTAL IDEAS</span>
+                                                <span class="d-block text-uppercase text-light">TOTAL IDEAS</span>
                                             </div>
                                         </div>
                                     </div>
@@ -142,7 +142,7 @@
                                             </div>
                                             <div class="col">
                                                 <h3 class="f-w-300">26</h3>
-                                                <span class="d-block text-uppercase">TOTAL LOCATIONS</span>
+                                                <span class="d-block text-uppercase text-light">TOTAL LOCATIONS</span>
                                             </div>
                                         </div>
                                     </div>
@@ -158,7 +158,7 @@
                                             <div class="col-auto">
                                                 <i class="fab fa-facebook-f text-primary f-36"></i>
                                             </div>
-                                            <div class="col text-right">
+                                            <div class="col text-end">
                                                 <h3>12,281</h3>
                                                 <h5 class="text-c-green mb-0">+7.2% <span class="text-muted">Total Likes</span></h5>
                                             </div>
@@ -189,7 +189,7 @@
                                             <div class="col-auto">
                                                 <i class="fab fa-twitter text-c-blue f-36"></i>
                                             </div>
-                                            <div class="col text-right">
+                                            <div class="col text-end">
                                                 <h3>11,200</h3>
                                                 <h5 class="text-c-purple mb-0">+6.2% <span class="text-muted">Total Likes</span></h5>
                                             </div>
@@ -220,7 +220,7 @@
                                             <div class="col-auto">
                                                 <i class="fab fa-google-plus-g text-c-red f-36"></i>
                                             </div>
-                                            <div class="col text-right">
+                                            <div class="col text-end">
                                                 <h3>10,500</h3>
                                                 <h5 class="text-c-blue mb-0">+5.9% <span class="text-muted">Total Likes</span></h5>
                                             </div>
@@ -253,10 +253,10 @@
                                         <h5>Rating</h5>
                                         <div class="card-header-right">
                                             <div class="btn-group card-option">
-                                                <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                                     <i class="feather icon-more-horizontal"></i>
                                                 </button>
-                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-right">
+                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-end">
                                                     <li class="dropdown-item full-card"><a href="#!"><span><i class="feather icon-maximize"></i> maximize</span><span style="display:none"><i class="feather icon-minimize"></i> Restore</span></a></li>
                                                     <li class="dropdown-item minimize-card"><a href="#!"><span><i class="feather icon-minus"></i> collapse</span><span style="display:none"><i class="feather icon-plus"></i> expand</span></a></li>
                                                     <li class="dropdown-item reload-card"><a href="#!"><i class="feather icon-refresh-cw"></i> reload</a></li>
@@ -269,44 +269,44 @@
                                     <div class="card-block">
                                         <div class="row align-items-center justify-content-center m-b-20">
                                             <div class="col-6">
-                                                <h2 class="f-w-300 d-flex align-items-center float-left m-0">4.7 <i class="fas fa-star f-10 m-l-10 text-c-yellow"></i></h2>
+                                                <h2 class="f-w-300 d-flex align-items-center float-start m-0">4.7 <i class="fas fa-star f-10 m-l-10 text-c-yellow"></i></h2>
                                             </div>
                                             <div class="col-6">
-                                                <h6 class="d-flex  align-items-center float-right m-0">0.4 <i class="fas fa-caret-up text-c-green f-22 m-l-10"></i></h6>
+                                                <h6 class="d-flex  align-items-center float-end m-0">0.4 <i class="fas fa-caret-up text-c-green f-22 m-l-10"></i></h6>
                                             </div>
                                         </div>
                                         <div class="row">
                                             <div class="col-xl-12">
-                                                <h6 class="align-items-center float-left"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>5</h6>
-                                                <h6 class="align-items-center float-right">384</h6>
+                                                <h6 class="align-items-center float-start"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>5</h6>
+                                                <h6 class="align-items-center float-end">384</h6>
                                                 <div class="progress m-t-30 m-b-20" style="height: 6px;">
                                                     <div class="progress-bar progress-c-theme" role="progressbar" style="width: 70%;" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             </div>
                                             <div class="col-xl-12">
-                                                <h6 class="align-items-center float-left"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>4</h6>
-                                                <h6 class="align-items-center float-right">145</h6>
+                                                <h6 class="align-items-center float-start"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>4</h6>
+                                                <h6 class="align-items-center float-end">145</h6>
                                                 <div class="progress m-t-30  m-b-20" style="height: 6px;">
                                                     <div class="progress-bar progress-c-theme" role="progressbar" style="width: 35%;" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             </div>
                                             <div class="col-xl-12">
-                                                <h6 class="align-items-center float-left"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>3</h6>
-                                                <h6 class="align-items-center float-right">24</h6>
+                                                <h6 class="align-items-center float-start"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>3</h6>
+                                                <h6 class="align-items-center float-end">24</h6>
                                                 <div class="progress m-t-30  m-b-20" style="height: 6px;">
                                                     <div class="progress-bar progress-c-theme" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             </div>
                                             <div class="col-xl-12">
-                                                <h6 class="align-items-center float-left"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>2</h6>
-                                                <h6 class="align-items-center float-right">1</h6>
+                                                <h6 class="align-items-center float-start"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>2</h6>
+                                                <h6 class="align-items-center float-end">1</h6>
                                                 <div class="progress m-t-30  m-b-20" style="height: 6px;">
                                                     <div class="progress-bar progress-c-theme" role="progressbar" style="width: 10%;" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             </div>
                                             <div class="col-xl-12">
-                                                <h6 class="align-items-center float-left"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>1</h6>
-                                                <h6 class="align-items-center float-right">0</h6>
+                                                <h6 class="align-items-center float-start"><i class="fas fa-star f-10 m-r-10 text-c-yellow"></i>1</h6>
+                                                <h6 class="align-items-center float-end">0</h6>
                                                 <div class="progress m-t-30  m-b-20" style="height: 6px;">
                                                     <div class="progress-bar" role="progressbar" style="width:0;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
@@ -324,10 +324,10 @@
                                         <h5>Recent Users</h5>
                                         <div class="card-header-right">
                                             <div class="btn-group card-option">
-                                                <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                                     <i class="feather icon-more-horizontal"></i>
                                                 </button>
-                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-right">
+                                                <ul class="list-unstyled card-option dropdown-menu dropdown-menu-end">
                                                     <li class="dropdown-item full-card"><a href="#!"><span><i class="feather icon-maximize"></i> maximize</span><span style="display:none"><i class="feather icon-minimize"></i> Restore</span></a></li>
                                                     <li class="dropdown-item minimize-card"><a href="#!"><span><i class="feather icon-minus"></i> collapse</span><span style="display:none"><i class="feather icon-plus"></i> expand</span></a></li>
                                                     <li class="dropdown-item reload-card"><a href="#!"><i class="feather icon-refresh-cw"></i> reload</a></li>
@@ -342,7 +342,7 @@
                                             <table class="table table-hover">
                                                 <tbody>
                                                     <tr class="unread">
-                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-1.jpg" alt="activity-user"></td>
+                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-1.png" alt="activity-user"></td>
                                                         <td>
                                                             <h6 class="mb-1">Isabella Christensen</h6>
                                                             <p class="m-0">Lorem Ipsum is simply dummy</p>
@@ -353,7 +353,7 @@
                                                         <td><a href="#!" class="label theme-bg2 text-white f-12">Reject</a><a href="#!" class="label theme-bg text-white f-12">Approve</a></td>
                                                     </tr>
                                                     <tr class="unread">
-                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-2.jpg" alt="activity-user"></td>
+                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-2.png" alt="activity-user"></td>
                                                         <td>
                                                             <h6 class="mb-1">Mathilde Andersen</h6>
                                                             <p class="m-0">Lorem Ipsum is simply</p>
@@ -364,7 +364,7 @@
                                                         <td><a href="#!" class="label theme-bg2 text-white f-12">Reject</a><a href="#!" class="label theme-bg text-white f-12">Approve</a></td>
                                                     </tr>
                                                     <tr class="unread">
-                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-3.jpg" alt="activity-user"></td>
+                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-3.png" alt="activity-user"></td>
                                                         <td>
                                                             <h6 class="mb-1">Karla Sorensen</h6>
                                                             <p class="m-0">Lorem Ipsum is simply dummy</p>
@@ -375,7 +375,7 @@
                                                         <td><a href="#!" class="label theme-bg2 text-white f-12">Reject</a><a href="#!" class="label theme-bg text-white f-12">Approve</a></td>
                                                     </tr>
                                                     <tr class="unread">
-                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-1.jpg" alt="activity-user"></td>
+                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-1.png" alt="activity-user"></td>
                                                         <td>
                                                             <h6 class="mb-1">Ida Jorgensen</h6>
                                                             <p class="m-0">Lorem Ipsum is simply</p>
@@ -386,7 +386,7 @@
                                                         <td><a href="#!" class="label theme-bg2 text-white f-12">Reject</a><a href="#!" class="label theme-bg text-white f-12">Approve</a></td>
                                                     </tr>
                                                     <tr class="unread">
-                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-2.jpg" alt="activity-user"></td>
+                                                        <td><img class="rounded-circle" style="width:40px;" src="assets/images/user/avatar-2.png" alt="activity-user"></td>
                                                         <td>
                                                             <h6 class="mb-1">Albert Andersen</h6>
                                                             <p class="m-0">Lorem Ipsum is</p>
@@ -428,7 +428,6 @@
 <script src="assets/plugins/notification/js/bootstrap-growl.min.js"></script>
 <!-- dashboard-custom js -->
 <script src="assets/js/pages/dashboard-custom.js"></script>
-@include('html.layouts.footer-bottom-link')
 </body>
 
 </html>

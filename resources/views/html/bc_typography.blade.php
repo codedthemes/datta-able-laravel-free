@@ -71,18 +71,18 @@
                                     <div class="card-header">
                                         <h5>Inline Text Elements</h5>
                                     </div>
-                                    <div class="card-body">
-                                        <p class="lead m-t-0">Your title goes here</p>
+                                    <div class="card-body text-light">
+                                        <p class="lead m-t-0 text-light">Your title goes here</p>
                                         You can use the mark tag to
                                         <mark>highlight</mark> text.
                                         <br>
-                                        <del>This line of text is meant to be treated as deleted text.</del>
+                                        <del class="text-light">This line of text is meant to be treated as deleted text.</del>
                                         <br>
-                                        <ins>This line of text is meant to be treated as an addition to the document.</ins>
+                                        <ins class="text-light">This line of text is meant to be treated as an addition to the document.</ins>
                                         <br>
-                                        <strong>rendered as bold text</strong>
+                                        <strong class="text-light">rendered as bold text</strong>
                                         <br>
-                                        <em>rendered as italicized text</em>
+                                        <em class="text-light">rendered as italicized text</em>
                                     </div>
                                 </div>
                             </div>
@@ -123,21 +123,21 @@
                                     </div>
                                     <div class="card-body">
                                         <ul>
-                                            <li>Lorem ipsum dolor sit amet</li>
-                                            <li>Consectetur adipiscing elit</li>
-                                            <li>Integer molestie lorem at massa</li>
-                                            <li>Facilisis in pretium nisl aliquet</li>
-                                            <li>Nulla volutpat aliquam velit
+                                            <li class="text-light">Lorem ipsum dolor sit amet</li>
+                                            <li class="text-light">Consectetur adipiscing elit</li>
+                                            <li class="text-light">Integer molestie lorem at massa</li>
+                                            <li class="text-light">Facilisis in pretium nisl aliquet</li>
+                                            <li class="text-light">Nulla volutpat aliquam velit
                                                 <ul>
-                                                    <li>Phasellus iaculis neque</li>
-                                                    <li>Purus sodales ultricies</li>
-                                                    <li>Vestibulum laoreet porttitor sem</li>
-                                                    <li>Ac tristique libero volutpat at</li>
+                                                    <li class="text-light">Phasellus iaculis neque</li>
+                                                    <li class="text-light">Purus sodales ultricies</li>
+                                                    <li class="text-light">Vestibulum laoreet porttitor sem</li>
+                                                    <li class="text-light">Ac tristique libero volutpat at</li>
                                                 </ul>
                                             </li>
-                                            <li>Faucibus porta lacus fringilla vel</li>
-                                            <li>Aenean sit amet erat nunc</li>
-                                            <li>Eget porttitor lorem</li>
+                                            <li class="text-light">Faucibus porta lacus fringilla vel</li>
+                                            <li class="text-light">Aenean sit amet erat nunc</li>
+                                            <li class="text-light">Eget porttitor lorem</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -149,21 +149,21 @@
                                     </div>
                                     <div class="card-body">
                                         <ol>
-                                            <li>Lorem ipsum dolor sit amet</li>
-                                            <li>Consectetur adipiscing elit</li>
-                                            <li>Integer molestie lorem at massa</li>
-                                            <li>Facilisis in pretium nisl aliquet</li>
-                                            <li>Nulla volutpat aliquam velit
+                                            <li class="text-light">Lorem ipsum dolor sit amet</li>
+                                            <li class="text-light">Consectetur adipiscing elit</li>
+                                            <li class="text-light">Integer molestie lorem at massa</li>
+                                            <li class="text-light">Facilisis in pretium nisl aliquet</li>
+                                            <li class="text-light">Nulla volutpat aliquam velit
                                                 <ul>
-                                                    <li>Phasellus iaculis neque</li>
-                                                    <li>Purus sodales ultricies</li>
-                                                    <li>Vestibulum laoreet porttitor sem</li>
-                                                    <li>Ac tristique libero volutpat at</li>
+                                                    <li class="text-light">Phasellus iaculis neque</li>
+                                                    <li class="text-light">Purus sodales ultricies</li>
+                                                    <li class="text-light">Vestibulum laoreet porttitor sem</li>
+                                                    <li class="text-light">Ac tristique libero volutpat at</li>
                                                 </ul>
                                             </li>
-                                            <li>Faucibus porta lacus fringilla vel</li>
-                                            <li>Aenean sit amet erat nunc</li>
-                                            <li>Eget porttitor lorem</li>
+                                            <li class="text-light">Faucibus porta lacus fringilla vel</li>
+                                            <li class="text-light">Aenean sit amet erat nunc</li>
+                                            <li class="text-light">Eget porttitor lorem</li>
                                         </ol>
                                     </div>
                                 </div>
@@ -175,21 +175,21 @@
                                     </div>
                                     <div class="card-body">
                                         <ul class="list-unstyled">
-                                            <li>Lorem ipsum dolor sit amet</li>
-                                            <li>Integer molestie lorem at massa
+                                            <li class="text-light">Lorem ipsum dolor sit amet</li>
+                                            <li class="text-light">Integer molestie lorem at massa
                                                 <ul>
-                                                    <li>Phasellus iaculis neque</li>
+                                                    <li class="text-light">Phasellus iaculis neque</li>
                                                 </ul>
                                             </li>
-                                            <li>Faucibus porta lacus fringilla vel</li>
-                                            <li>Eget porttitor lorem</li>
+                                            <li class="text-light">Faucibus porta lacus fringilla vel</li>
+                                            <li class="text-light">Eget porttitor lorem</li>
                                         </ul>
                                         <h5>Inline</h5>
                                         <hr>
                                         <ul class="list-inline m-b-0">
-                                            <li class="list-inline-item">Lorem ipsum</li>
-                                            <li class="list-inline-item">Phasellus iaculis</li>
-                                            <li class="list-inline-item">Nulla volutpat</li>
+                                            <li class="list-inline-item text-light">Lorem ipsum</li>
+                                            <li class="list-inline-item text-light">Phasellus iaculis</li>
+                                            <li class="list-inline-item text-light">Nulla volutpat</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -204,14 +204,14 @@
                                             Your awesome text goes here.
                                         </p>
                                         <blockquote class="blockquote">
-                                            <p class="mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+                                            <p class="mb-2 text-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
                                             <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
                                         </blockquote>
                                         <p class="text-muted m-b-15 m-t-20">
-                                            Add <code>.text-right</code> for a blockquote with right-aligned content.
+                                            Add <code>.text-end</code> for a blockquote with right-aligned content.
                                         </p>
-                                        <blockquote class="blockquote text-right">
-                                            <p class="mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+                                        <blockquote class="blockquote text-end">
+                                            <p class="mb-2  text-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
                                             <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
                                         </blockquote>
                                     </div>
@@ -224,18 +224,18 @@
                                     </div>
                                     <div class="card-body">
                                         <dl class="dl-horizontal row">
-                                            <dt class="col-sm-3">Description lists</dt>
-                                            <dd class="col-sm-9">A description list is perfect for defining terms.</dd>
+                                            <dt class="col-sm-3  text-light">Description lists</dt>
+                                            <dd class="col-sm-9  text-light">A description list is perfect for defining terms.</dd>
 
-                                            <dt class="col-sm-3">Euismod</dt>
-                                            <dd class="col-sm-9">Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.</dd>
-                                            <dd class="col-sm-9">Donec id elit non mi porta gravida at eget metus.</dd>
+                                            <dt class="col-sm-3  text-light">Euismod</dt>
+                                            <dd class="col-sm-9  text-light">Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.</dd>
+                                            <dd class="col-sm-9  text-light">Donec id elit non mi porta gravida at eget metus.</dd>
 
-                                            <dt class="col-sm-3">Malesuada porta</dt>
-                                            <dd class="col-sm-9">Etiam porta sem malesuada magna mollis euismod.</dd>
+                                            <dt class="col-sm-3  text-light">Malesuada porta</dt>
+                                            <dd class="col-sm-9  text-light">Etiam porta sem malesuada magna mollis euismod.</dd>
 
-                                            <dt class="col-sm-3 text-truncate">Truncated term is truncated</dt>
-                                            <dd class="col-sm-9">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</dd>
+                                            <dt class="col-sm-3 text-truncate  text-light">Truncated term is truncated</dt>
+                                            <dd class="col-sm-9  text-light">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</dd>
                                         </dl>
                                     </div>
                                 </div>
@@ -252,7 +252,6 @@
 <!-- [ Main Content ] end -->
 
 @include('html.layouts.footer')
-@include('html.layouts.footer-bottom-link')
 
 </body>
 
