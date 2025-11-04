@@ -21,8 +21,6 @@
     <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
     <!-- fontawesome icon -->
     <link rel="stylesheet" href="assets/fonts/fontawesome/css/fontawesome-all.min.css">
-    <!-- animation css -->
-    <link rel="stylesheet" href="assets/plugins/animation/css/animate.min.css">
     <!-- vendor css -->
     <link rel="stylesheet" href="assets/css/style.css">
 
@@ -50,9 +48,8 @@
                         </div>
                         <div class="input-group mb-4">
                             <input name="password" type="password" value="demo" class="form-control" placeholder="Password">
-
                         </div>
-                        <div class="form-group text-left">
+                        <div class="form-group text-start">
                             <div class="checkbox checkbox-fill d-inline">
                                 <input name="save_credentials" type="checkbox" name="checkbox-fill-1" id="checkbox-fill-a1" checked="">
                                 <label for="checkbox-fill-a1" class="cr"> Keep in logged-in</label>
@@ -68,8 +65,8 @@
     </div>
 
     <!-- Required Js -->
-    <script src="assets/js/vendor-all.min.js"></script><script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/pcoded.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/popper.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
 
 </body>
 </html>

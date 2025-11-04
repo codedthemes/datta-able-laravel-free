@@ -15,7 +15,7 @@
     transition: all 0.3s ease-in-out;
 
     .main-friend-cont {
-        height: calc(100vh - 66px);
+        height: calc(100vh - 98px);
     }
 
     .h-list-header {
@@ -210,8 +210,8 @@
             }
 
             .btn-attach {
-                border-radius: 50%;
-                padding: 5px;
+                border-radius: 50% !important;
+                padding: 2px 5px;
                 margin-right: 5px;
 
                 > i {
@@ -220,8 +220,8 @@
             }
 
             .btn-send {
-                border-radius: 50%;
-                padding: 10px;
+                border-radius: 50% !important;
+                padding: 6px 8px;
                 margin-left: 5px;
                 position: absolute;
                 right: -45px;
@@ -366,55 +366,8 @@
 }
 /* massage page start */
 
-.msg-card {
-    .msg-user-list {
-        height: calc(100vh - 300px);
-    }
-
-    .msg-user-chat {
-        background: lighten($primary-color,45%);
-        height: calc(100vh - 330px);
-        padding-top: 25px;
-        padding-bottom: 25px;
-        padding-left: 5px;
-        padding-right: 5px;
-    }
-
-    .msg-block {
-        > .row {
-            > div {
-                &:before {
-                    content: "";
-                    width: 1px;
-                    height: 100%;
-                    background: #f1f1f1;
-                    position: absolute;
-                    top: 0;
-                }
-
-                &:first-child {
-                    &:before {
-                        right: 0;
-                    }
-                }
-
-                &:last-child {
-                    &:before {
-                        left: -1px;
-                    }
-                }
-            }
-        }
-    }
-}
 .main-friend-chat{
     padding-bottom: 15px;
-}
-
-@media screen and (max-width: 991px) {
-    .msg-card .msg-block>.row>div:before{
-        background: none;
-    }
 }
 /* massage page end */
 /**====== Chat css end ======**/

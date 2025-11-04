@@ -5,7 +5,7 @@
 
     @include('html.layouts.head')
     <!-- notification css -->
-    <link rel="stylesheet" href="assets/plugins/notification/css/notification.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/notifier.css">
     @include('html.layouts.head-bottom-link')
 
 </head>
@@ -46,51 +46,58 @@
                                         <h5>Notification Alert</h5>
                                     </div>
                                     <div class="card-block">
-                                        <p>Notification color : <code> data-type="inverse"</code> Notification position : <code> data-align="left" </code></p>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="top" data-align="left" data-notify-icon="feather icon-bell">Top Left</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="top" data-align="right" data-notify-icon="feather icon-layers">Top Right</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="top" data-align="center" data-notify-icon="feather icon-shopping-cart">Top Center</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="bottom" data-align="left">Bottom Left</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="bottom" data-align="right">Bottom Right</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-from="bottom" data-align="center">Bottom Center</button>
+                                        <button type="button" class="btn btn-primary" id="btn-default">Default</button>
+                                        <button type="button" class="btn btn-info" id="btn-info">Info</button>
+                                        <button type="button" class="btn btn-success" id="btn-success">Success</button>
+                                        <button type="button" class="btn btn-warning" id="btn-warning">Warning</button>
+                                        <button type="button" class="btn btn-danger" id="btn-danger">Danger</button>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-sm-12">
                                 <div class="card">
                                     <div class="card-header">
-                                        <h5>Notification Position</h5>
+                                        <h5>Notification with Icons</h5>
                                     </div>
                                     <div class="card-block">
-                                        <p>Change data-type : <code> data-type="inverse"</code> to change notification color</p>
-                                        <button class="btn notifications btn-inverse" data-type="inverse" data-from="top" data-align="right" data-notify-icon="feather icon-bell">Inverse</button>
-                                        <button class="btn notifications btn-primary" data-type="primary" data-from="top" data-align="right" data-notify-icon="feather icon-layers">Primary</button>
-                                        <button class="btn notifications btn-info" data-type="info" data-from="top" data-align="right" data-notify-icon="feather icon-shopping-cart">Info</button>
-                                        <button class="btn notifications btn-success" data-type="success" data-from="top" data-align="right">success</button>
-                                        <button class="btn notifications btn-warning" data-type="warning" data-from="top" data-align="right">Warning</button>
-                                        <button class="btn notifications btn-danger" data-type="danger" data-from="top" data-align="right">Danger</button>
+                                        <button type="button" class="btn btn-primary"
+                                            id="btn-default-i">Default</button>
+                                        <button type="button" class="btn btn-info" id="btn-info-i">Info</button>
+                                        <button type="button" class="btn btn-success"
+                                            id="btn-success-i">Success</button>
+                                        <button type="button" class="btn btn-warning"
+                                            id="btn-warning-i">Warning</button>
+                                        <button type="button" class="btn btn-danger" id="btn-danger-i">Danger</button>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-sm-12">
                                 <div class="card">
                                     <div class="card-header">
-                                        <h5>Notification Behaviour</h5>
+                                        <h5>Auto Close Notifications</h5>
                                     </div>
                                     <div class="card-block">
-                                        <p>use code <code>data-animation-in="animated fadeIn" data-animation-out="animated fadeOut"</code> notification animation effect</p>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated fadeIn" data-animation-out="animated fadeOut">Fade In</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated fadeInLeft" data-animation-out="animated fadeOutLeft">Fade In Left</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated fadeInRight" data-animation-out="animated fadeOutRight">Fade In Right</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated fadeInUp" data-animation-out="animated fadeOutUp">Fade In Up</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated fadeInDown" data-animation-out="animated fadeOutDown">Fade In Down</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated bounceIn" data-animation-out="animated bounceOut">Bounce In</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated bounceInLeft" data-animation-out="animated bounceOutLeft">Bounce In Left</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated bounceInRight" data-animation-out="animated bounceOutRight">Bounce In Right</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated rotateInDownRight" data-animation-out="animated rotateOutUpRight">Fall In Right</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated rotateIn" data-animation-out="animated rotateOut">Rotate In</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated flipInX" data-animation-out="animated flipOutX">Flip In X</button>
-                                        <button class="btn notifications btn-primary" data-type="inverse" data-animation-in="animated flipInY" data-animation-out="animated flipOutY">Flip In Y</button>
+                                        <button type="button" class="btn btn-primary"
+                                            id="btn-default-ac">Default</button>
+                                        <button type="button" class="btn btn-info" id="btn-info-ac">Info</button>
+                                        <button type="button" class="btn btn-success"
+                                            id="btn-success-ac">Success</button>
+                                        <button type="button" class="btn btn-warning"
+                                            id="btn-warning-ac">Warning</button>
+                                        <button type="button" class="btn btn-danger" id="btn-danger-ac">Danger</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-12">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h5>Using the notification.hide() method</h5>
+                                    </div>
+                                    <div class="card-block">
+                                        <button type="button" class="btn btn-primary" id="btn-nt-show">Show
+                                            Notification</button>
+                                        <button type="button" class="btn btn-danger" id="btn-nt-hide">Hide
+                                            Notification</button>
                                     </div>
                                 </div>
                             </div>
@@ -107,9 +114,8 @@
 
 @include('html.layouts.footer')
 <!-- notification Js -->
-<script src="assets/plugins/notification/js/bootstrap-growl.min.js"></script>
+<script src="assets/js/plugins/notifier.js"></script>
 <script src="assets/js/pages/ac-notification.js"></script>
-@include('html.layouts.footer-bottom-link')
 
 </body>
 

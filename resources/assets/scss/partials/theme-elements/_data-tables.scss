@@ -17,6 +17,15 @@
         border-top: 2px solid $theme-border;
     }
 }
+
+.table-inverse {
+    >:not(caption) {
+        >*>* {
+            background: transparent;
+        }
+    }
+}
+
 /* Border versions */
 
 .table-bordered {
@@ -37,9 +46,11 @@
 /* Hover effect */
 
 .table-hover {
-    tbody tr {
-        &:hover {
-            background-color: transparentize($primary-color,0.95);
+    >tbody {
+        >tr {
+            &:hover>* {
+                --bs-table-bg-state: #{transparentize($primary-color,0.95)};
+            }
         }
     }
 }
@@ -79,79 +90,3 @@
         }
     }
 }
-/* fixed header position */
-
-table.dataTable.fixedHeader-floating {
-    top: 0 !important;
-    @media screen and (max-width:992px) {
-        display: none !important;
-    }
-}
-
-@media screen and (max-width:992px) {
-    .fixedHeader-locked {
-        display: none !important;
-    }
-}
-
-/**  =====================
-      Foo-table css start
-==========================  **/
-
-.footable .pagination > {
-    .active > {
-        a,
-        span {
-            background-color: $primary-color;
-            border-color: $primary-color;
-
-            &:focus,
-            &:hover {
-                background-color: $primary-color;
-                border-color: $primary-color;
-            }
-        }
-    }
-
-    li > {
-        a,
-        span {
-            color: #222;
-        }
-    }
-}
-
-.footable-details.table,
-.footable.table {
-    margin-bottom: 0;
-}
-
-table {
-    &.footable > tfoot > tr.footable-paging > td > span.label {
-        margin-bottom: 0;
-    }
-
-    &.footable-paging-center > tfoot > tr.footable-paging > td {
-        padding-bottom: 0;
-    }
-}
-
-.table-columned > {
-    tbody > {
-        tr > {
-            td {
-                border: 0;
-                border-left: 1px solid $theme-border;
-            }
-
-            th {
-                border: 0;
-            }
-        }
-    }
-}
-/**====== Foo-table css end ======**/
-table.dataTable.dtr-inline.collapsed>tbody>tr[role="row"]>td:first-child:before, table.dataTable.dtr-inline.collapsed>tbody>tr[role="row"]>th:first-child:before{
-    top: 18px;
-}
-/**====== Data Tables css end ======**/

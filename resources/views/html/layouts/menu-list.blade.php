@@ -7,7 +7,6 @@
         <li><a href="{{ route('index') }}">Default</a></li>
     </ul>
 </li>
-
 <li class="nav-item pcoded-menu-caption">
     <label>UI Element</label>
 </li>
@@ -23,14 +22,12 @@
         <li><a href="{{ route('ac_notification') }}">Notification</a></li>
     </ul>
 </li>
-
 <li data-username="icons Feather Fontawsome flag material simple line themify" class="nav-item pcoded-hasmenu">
     <a href="#!" class="nav-link"><span class="pcoded-micon"><i class="feather icon-feather"></i></span><span class="pcoded-mtext">Icons</span></a>
     <ul class="pcoded-submenu">
         <li><a href="{{ route('icon-feather') }}">Feather<span class="pcoded-badge label label-danger">NEW</span></a></li>
     </ul>
 </li>
-
 <li class="nav-item pcoded-menu-caption">
     <label>table</label>
 </li>
@@ -55,7 +52,6 @@
         <li><a href="{{ route('map-google') }}">Google</a></li>
     </ul>
 </li>
-
 <li class="nav-item pcoded-menu-caption">
     <label>Pages</label>
 </li>
@@ -67,7 +63,6 @@
         <li><a href="{{ route('auth-reset-password') }}" target="_blank">Reset password</a></li>
     </ul>
 </li>
-
 <li class="nav-item pcoded-menu-caption">
     <label>Other</label>
 </li>
@@ -90,4 +85,3 @@
     <label>Support</label>
 </li>
 <li data-username="Documentation" class="nav-item"><a href="https://codedthemes.gitbook.io/datta-laravel/" class="nav-link" target="_blank"><span class="pcoded-micon"><i class="feather icon-book"></i></span><span class="pcoded-mtext">Documentation</span></a></li>
-

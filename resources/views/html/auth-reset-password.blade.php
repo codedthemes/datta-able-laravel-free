@@ -21,8 +21,6 @@
     <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
     <!-- fontawesome icon -->
     <link rel="stylesheet" href="assets/fonts/fontawesome/css/fontawesome-all.min.css">
-    <!-- animation css -->
-    <link rel="stylesheet" href="assets/plugins/animation/css/animate.min.css">
     <!-- vendor css -->
     <link rel="stylesheet" href="assets/css/style.css">
 
@@ -47,15 +45,15 @@
                         <input type="email" class="form-control" placeholder="Email">
                     </div>
                     <button class="btn btn-primary mb-4 shadow-2">Reset Password</button>
-                    <p class="mb-0 text-muted">Back to  <a href="{{ route('auth-signin') }}">Login</a></p>
+                    <p class="mb-0 text-muted">Don’t have an account? <a href="{{ route('auth-signup') }}">Signup</a></p>
                 </div>
             </div>
         </div>
     </div>
 
     <!-- Required Js -->
-    <script src="assets/js/vendor-all.min.js"></script><script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/pcoded.min.js"></script>
-
+    <script src="assets/plugins/bootstrap/js/popper.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    
 </body>
 </html>

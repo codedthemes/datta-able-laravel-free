@@ -1,5 +1,5 @@
 var gulp = require('gulp'), // main
-    sass = require('gulp-sass'), // scss compiler
+    sass = require('gulp-sass')(require('sass')); // scss compiler
     concat = require('gulp-concat'), // merge two files
     uglify = require('gulp-uglify'), // minify js files
     rename = require('gulp-rename'), // rename files
@@ -18,21 +18,27 @@ var gulp = require('gulp'), // main
 gulp.task('sass', function() {
     // main style css
     var maincss = gulp.src('resources/assets/scss/*.scss')
-        .pipe(sass())
+        .pipe(sass({
+            silenceDeprecations: ['slash-div','legacy-js-api','mixed-decls', 'color-functions', 'global-builtin', 'import']
+        }))
         .pipe(autoprefixer())
         .pipe(cssbeautify())
         .pipe(gulp.dest('public/assets/css'))
 
     // layout style css
     var layoutcss = gulp.src('resources/assets/scss/partials/layouts/*.scss')
-        .pipe(sass())
+        .pipe(sass({
+            silenceDeprecations: ['slash-div','legacy-js-api','mixed-decls', 'color-functions', 'global-builtin', 'import']
+        }))
         .pipe(autoprefixer())
         .pipe(cssbeautify())
         .pipe(gulp.dest('public/assets/css/layouts'))
 
     // Extra pages style css
     var pagescss = gulp.src('resources/assets/scss/partials/pages/*.scss')
-        .pipe(sass())
+        .pipe(sass({
+            silenceDeprecations: ['slash-div','legacy-js-api','mixed-decls', 'color-functions', 'global-builtin', 'import']
+        }))
         .pipe(autoprefixer())
         .pipe(cssbeautify())
         .pipe(gulp.dest('public/assets/css/pages'))
@@ -45,11 +51,15 @@ gulp.task('sass', function() {
 gulp.task('build', function() {
     var cpyassets = gulp.src(['resources/assets/**/*.*', '!resources/assets/scss/**/*.*'])
         .pipe(gulp.dest('public/assets'));
+    var cpyassetsLandingPage = gulp.src(['resources/views/html/extrapages/landingpage/assets/**/*.*'])
+    .pipe(gulp.dest('public/landingpage/assets'));
+    var cpyassets404 = gulp.src(['resources/views/html/extrapages/404/2/**/*.*'])
+    .pipe(gulp.dest('public/404/assets'));
     var cpyextpage = gulp.src('resources/views/html/extra-pages/**/*.*')
         .pipe(gulp.dest('public/extra-pages'));
     var cpydoc = gulp.src('resources/views/doc/*.*')
         .pipe(gulp.dest('public/doc'));
-    return merge(cpyassets, cpyextpage, cpydoc);
+    return merge(cpyassets,cpyassetsLandingPage,cpyassets404, cpyextpage, cpydoc);
 });
 //  [ Copy assets ] end
 
@@ -130,7 +140,7 @@ gulp.task('imgmin', function() {
 gulp.task('watch', function() {
     gulp.watch('resources/assets/scss/**/*.scss', gulp.series('sass')).on('change', browsersync.reload);
     gulp.watch('resources/assets/js/**/*.js', gulp.series('build-js')).on('change', browsersync.reload);
-    gulp.watch('resources/views/html/**/*.html', gulp.series('build-html')).on('change', browsersync.reload);
+    //gulp.watch('resources/views/html/**/*.html', gulp.series('build-html')).on('change', browsersync.reload);
     gulp.watch('resources/views/doc/**/*.html', gulp.series('build')).on('change', browsersync.reload);
 })
 //  [ watch ] start

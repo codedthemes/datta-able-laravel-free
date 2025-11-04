@@ -1,81 +1,63 @@
 'use strict';
-$(window).on('load', function() {
-    function notify(message, type) {
-        $.growl({
-            message: message
-        }, {
-            type: type,
-            allow_dismiss: false,
-            label: 'Cancel',
-            className: 'btn-xs btn-inverse',
-            placement: {
-                from: 'bottom',
-                align: 'right'
-            },
-            delay: 2500,
-            animate: {
-                enter: 'animated fadeInRight',
-                exit: 'animated fadeOutRight'
-            },
-            offset: {
-                x: 30,
-                y: 30
-            }
-        });
-    };
-    notify('Welcome to Notification page', 'inverse');
-});
-
-$(document).ready(function() {
-    function notify(from, align, icon, type, animIn, animOut) {
-        $.growl({
-            icon: icon,
-            title: ' Bootstrap Growl ',
-            message: 'Turning standard Bootstrap alerts into awesome notifications',
-            url: ''
-        }, {
-            element: 'body',
-            type: type,
-            allow_dismiss: true,
-            placement: {
-                from: from,
-                align: align
-            },
-            offset: {
-                x: 30,
-                y: 30
-            },
-            spacing: 10,
-            z_index: 999999,
-            delay: 2500,
-            timer: 1000,
-            url_target: '_blank',
-            mouse_over: false,
-            animate: {
-                enter: animIn,
-                exit: animOut
-            },
-            icon_type: 'class',
-            template: '<div data-growl="container" class="alert" role="alert">' +
-                '<button type="button" class="close" data-growl="dismiss">' +
-                '<span aria-hidden="true">&times;</span>' +
-                '<span class="sr-only">Close</span>' +
-                '</button>' +
-                '<span data-growl="icon"></span>' +
-                '<span data-growl="title"></span>' +
-                '<span data-growl="message"></span>' +
-                '<a href="#!" data-growl="url"></a>' +
-                '</div>'
-        });
-    };
-    $('.notifications.btn').on('click', function(e) {
-        e.preventDefault();
-        var nFrom = $(this).attr('data-from');
-        var nAlign = $(this).attr('data-align');
-        var nIcons = $(this).attr('data-notify-icon');
-        var nType = $(this).attr('data-type');
-        var nAnimIn = $(this).attr('data-animation-in');
-        var nAnimOut = $(this).attr('data-animation-out');
-        notify(nFrom, nAlign, nIcons, nType, nAnimIn, nAnimOut);
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelector("#btn-default").addEventListener('click', function () {
+        notifier.show('Hello!', 'I am a default notification.', '', '', 0);
     });
+    document.querySelector("#btn-info").addEventListener('click', function () {
+        notifier.show('Reminder!', 'You have a meeting at 10:30 AM.', 'info', '', 0);
+    });
+    document.querySelector("#btn-success").addEventListener('click', function () {
+        notifier.show('Well Done!', 'You just submit your resume successfuly.', 'success', '', 0);
+    });
+    document.querySelector("#btn-warning").addEventListener('click', function () {
+        notifier.show('Warning!', 'The data presented here can be change.', 'warning', '', 0);
+    });
+    document.querySelector("#btn-danger").addEventListener('click', function () {
+        notifier.show('Sorry!', 'Could not complete your transaction.', 'danger', '', 0);
+    });
+
+    document.querySelector("#btn-default-i").addEventListener('click', function () {
+        notifier.show('Default!', 'I am a default notification.', '', '../assets/images/notification/clock-48.png', 0);
+    });
+    document.querySelector("#btn-info-i").addEventListener('click', function () {
+        notifier.show('Reminder!', 'You have a meeting at 10:30 AM.', 'info', '../assets/images/notification/survey-48.png', 0);
+    });
+    document.querySelector("#btn-success-i").addEventListener('click', function () {
+        notifier.show('Well Done!', 'You just submit your resume successfuly.', 'success', '../assets/images/notification/ok-48.png', 0);
+    });
+    document.querySelector("#btn-warning-i").addEventListener('click', function () {
+        notifier.show('Warning!', 'The data presented here can be change.', 'warning', '../assets/images/notification/medium_priority-48.png', 0);
+    });
+    document.querySelector("#btn-danger-i").addEventListener('click', function () {
+        notifier.show('Sorry!', 'Could not complete your transaction.', 'danger', '../assets/images/notification/high_priority-48.png', 0);
+    });
+
+    document.querySelector("#btn-default-ac").addEventListener('click', function () {
+        notifier.show('Default!', 'I am a default notification.', '', '../assets/images/notification/clock-48.png', 4000);
+    });
+    document.querySelector("#btn-info-ac").addEventListener('click', function () {
+        notifier.show('Reminder!', 'You have a meeting at 10:30 AM.', 'info', '../assets/images/notification/survey-48.png', 4000);
+    });
+    document.querySelector("#btn-success-ac").addEventListener('click', function () {
+        notifier.show('Well Done!', 'You just submit your resume successfuly.', 'success', '../assets/images/notification/ok-48.png', 4000);
+    });
+    document.querySelector("#btn-warning-ac").addEventListener('click', function () {
+        notifier.show('Warning!', 'The data presented here can be change.', 'warning', '../assets/images/notification/medium_priority-48.png', 4000);
+    });
+    document.querySelector("#btn-danger-ac").addEventListener('click', function () {
+        notifier.show('Sorry!', 'Could not complete your transaction.', 'danger', '../assets/images/notification/high_priority-48.png', 4000);
+    });
+
+    var notificationId;
+
+    var showNotification = function () {
+        notificationId = notifier.show('Reminder!', 'You have a meeting at 10:30 AM.', 'info', '../assets/images/notification/survey-48.png', 4000);
+    };
+
+    var hideNotification = function () {
+        notifier.hide(notificationId);
+    };
+
+    document.querySelector('#btn-nt-show').addEventListener('click', showNotification);
+    document.querySelector('#btn-nt-hide').addEventListener('click', hideNotification);
 });

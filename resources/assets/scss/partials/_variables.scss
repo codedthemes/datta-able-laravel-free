@@ -28,7 +28,6 @@
             List of color for sidebar menu items icon colors
 */
 
-
 $header-height: 70px;
 $Menu-width: 264px;
 $Menu-collapsed-width: 80px;
@@ -73,17 +72,17 @@ $dark-layout-font: #adb7be;
 // Menu icon
 $menu-icon-color: $primary-color, #ff5252, #01a9ac ,#9575CD , #23b7e5, $warning-color;
 // Header background
-$color-header-name: blue, red, purple, lightblue, dark;
+$color-header-name: "blue", "red", "purple", "lightblue", "dark";
 $color-header-color: $primary-color, #ff5252, #9575CD ,#23b7e5,lighten($dark-layout,7%);
 // Menu background
-$color-menu-name: blue, red, purple, lightblue, dark;
+$color-menu-name: "blue", "red", "purple", "lightblue", "dark";
 $color-menu-color: $primary-color, #ff5252, #9575CD ,#23b7e5,lighten($dark-layout,7%);
 // Active background color
-$color-active-name: blue, red, purple, lightblue, dark;
-$color-active-color: $primary-color, #ff5252, #9575CD ,#23b7e5,lighten($dark-layout,7%);
+$color-active-name: "blue", "red", "purple", "lightblue", "yellow";
+$color-active-color: $primary-color, #ff5252, #9575CD ,#23b7e5,#f4c22b;
  // Menu title color
-$color-title-name: blue, red, purple, lightblue, dark;
-$color-title-color: $primary-color, #ff5252, #9575CD ,#23b7e5,lighten($dark-layout,7%);
+$color-title-name: "blue", "red", "purple", "lightblue", "yellow";
+$color-title-color: $primary-color, #ff5252, #9575CD ,#23b7e5,#f4c22b;
 
  // layout-6 background color
 $layout-6-bg-color:#23b7e5;
@@ -112,3 +111,10 @@ $theme-color-interval: 8% !default;
 $alert-bg-level: -10 !default;
 $alert-border-level: -9 !default;
 $alert-color-level: 6 !default;
+
+
+:root {
+    --bs-primary: #{$primary-color};
+    --bs-primary-light: #{rgba($primary-color,0.1)};
+    --bs-primary-rgb: 4, 169, 245;
+}

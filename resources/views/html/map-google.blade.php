@@ -178,11 +178,10 @@
 
 @include('html.layouts.footer')
 <!-- google-map Js -->
-<script src="https://developers.google.com/maps/documentation/javascript/examples/markerclusterer/markerclusterer.js"></script>
-<script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=true"></script>
+<script src="https://unpkg.com/@googlemaps/markerclustererplus/dist/index.min.js"></script>
+<script async defer src="https://maps.googleapis.com/maps/api/js?v=quarterly&callback=LazyMapsAPILoader&key=AIzaSyAChufWiMfwsmyX3Se1dRaN4t31z0xmIMo&v"></script>
 <script src="assets/plugins/google-maps/js/gmaps.js"></script>
 <script src="assets/js/pages/google-maps.js"></script>
-@include('html.layouts.footer-bottom-link')
 
 </body>
 

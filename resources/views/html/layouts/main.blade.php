@@ -50,10 +50,10 @@
 				<i class="feather icon-more-horizontal"></i>
 			</a>
 			<div class="collapse navbar-collapse">
-				<ul class="navbar-nav mr-auto">
+				<ul class="navbar-nav me-auto">
 					<li><a href="#!" class="full-screen" onclick="javascript:toggleFullScreen()"><i class="feather icon-maximize"></i></a></li>
 					<li class="nav-item dropdown">
-						<a class="dropdown-toggle" href="#" data-toggle="dropdown">Dropdown</a>
+						<a class="dropdown-toggle" href="#" data-bs-toggle="dropdown">Dropdown</a>
 						<ul class="dropdown-menu">
 							<li><a class="dropdown-item" href="#!">Action</a></li>
 							<li><a class="dropdown-item" href="#!">Another action</a></li>
@@ -64,7 +64,7 @@
 						<div class="main-search">
 							<div class="input-group">
 								<input type="text" id="m-search" class="form-control" placeholder="Search . . .">
-								<a href="#!" class="input-group-append search-close">
+								<a href="#!" class="input-group-append search-close me-1">
 									<i class="feather icon-x input-group-text"></i>
 								</a>
 								<span class="input-group-append search-btn btn btn-primary">
@@ -74,14 +74,14 @@
 						</div>
 					</li>
 				</ul>
-				<ul class="navbar-nav ml-auto">
+				<ul class="navbar-nav ms-auto">
 					<li>
 						<div class="dropdown">
-							<a class="dropdown-toggle" href="#" data-toggle="dropdown"><i class="icon feather icon-bell"></i></a>
-							<div class="dropdown-menu dropdown-menu-right notification">
+							<a class="dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="icon feather icon-bell"></i></a>
+							<div class="dropdown-menu dropdown-menu-end notification">
 								<div class="noti-head">
 									<h6 class="d-inline-block m-b-0">Notifications</h6>
-									<div class="float-right">
+									<div class="float-end">
 										<a href="#!" class="m-r-10">mark as read</a>
 										<a href="#!">clear all</a>
 									</div>
@@ -91,10 +91,10 @@
 										<p class="m-b-0">NEW</p>
 									</li>
 									<li class="notification">
-										<div class="media">
-											<img class="img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image">
-											<div class="media-body">
-												<p><strong>John Doe</strong><span class="n-time text-muted"><i class="icon feather icon-clock m-r-10"></i>30 min</span></p>
+										<div class="d-flex align-items-start">
+											<img class="img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image">
+											<div class="flex-grow-1">
+												<p><strong>John Doe</strong><span class="n-time text-muted"><i class="icon feather icon-clock me-1"></i>30 min</span></p>
 												<p>New ticket Added</p>
 											</div>
 										</div>
@@ -103,19 +103,19 @@
 										<p class="m-b-0">EARLIER</p>
 									</li>
 									<li class="notification">
-										<div class="media">
-											<img class="img-radius" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image">
-											<div class="media-body">
-												<p><strong>Joseph William</strong><span class="n-time text-muted"><i class="icon feather icon-clock m-r-10"></i>30 min</span></p>
+										<div class="d-flex align-items-start">
+											<img class="img-radius" src="assets/images/user/avatar-2.png" alt="Generic placeholder image">
+											<div class="flex-grow-1">
+												<p><strong>Joseph William</strong><span class="n-time text-muted"><i class="icon feather icon-clock me-1"></i>30 min</span></p>
 												<p>Prchace New Theme and make payment</p>
 											</div>
 										</div>
 									</li>
 									<li class="notification">
-										<div class="media">
-											<img class="img-radius" src="assets/images/user/avatar-3.jpg" alt="Generic placeholder image">
-											<div class="media-body">
-												<p><strong>Sara Soudein</strong><span class="n-time text-muted"><i class="icon feather icon-clock m-r-10"></i>30 min</span></p>
+										<div class="d-flex align-items-start">
+											<img class="img-radius" src="assets/images/user/avatar-3.png" alt="Generic placeholder image">
+											<div class="flex-grow-1">
+												<p><strong>Sara Soudein</strong><span class="n-time text-muted"><i class="icon feather icon-clock me-1"></i>30 min</span></p>
 												<p>currently login</p>
 											</div>
 										</div>
@@ -130,12 +130,12 @@
 					<li><a href="#!" class="displayChatbox"><i class="icon feather icon-mail"></i></a></li>
 					<li>
 						<div class="dropdown drp-user">
-							<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+							<a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
 								<i class="icon feather icon-settings"></i>
 							</a>
-							<div class="dropdown-menu dropdown-menu-right profile-notification">
+							<div class="dropdown-menu dropdown-menu-end profile-notification">
 								<div class="pro-head">
-									<img src="assets/images/user/avatar-1.jpg" class="img-radius" alt="User-Profile-Image">
+									<img src="assets/images/user/avatar-1.png" class="img-radius" alt="User-Profile-Image">
 									<span>{{Auth::user()->name}}</span>
 									<a href="{{ route('auth-signout') }}" class="dud-logout" title="Logout">
 										<i class="feather icon-log-out"></i>
@@ -177,147 +177,147 @@
 			<a href="#!" class="h-close-text"><i class="feather icon-chevrons-right"></i></a>
 			<div class="main-friend-cont scroll-div">
 				<div class="main-friend-list">
-					<div class="media userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image ">
+					<div class="d-flex userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image ">
 							<div class="live-status">3</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Josephin Doe<small class="d-block text-c-green">Typing . . </small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Lary Doe<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="3" data-status="online" data-username="Alice">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="3" data-status="online" data-username="Alice">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alice<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="4" data-status="offline" data-username="Alia">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="4" data-status="offline" data-username="Alia">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alia<small class="d-block text-muted">10 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="5" data-status="offline" data-username="Suzen">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="5" data-status="offline" data-username="Suzen">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Suzen<small class="d-block text-muted">15 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image ">
+					<div class="d-flex userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image ">
 							<div class="live-status">3</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Josephin Doe<small class="d-block text-c-green">Typing . . </small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Lary Doe<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="3" data-status="online" data-username="Alice">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="3" data-status="online" data-username="Alice">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alice<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="4" data-status="offline" data-username="Alia">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="4" data-status="offline" data-username="Alia">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alia<small class="d-block text-muted">10 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="5" data-status="offline" data-username="Suzen">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="5" data-status="offline" data-username="Suzen">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Suzen<small class="d-block text-muted">15 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image ">
+					<div class="d-flex userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image ">
 							<div class="live-status">3</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Josephin Doe<small class="d-block text-c-green">Typing . . </small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Lary Doe<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="3" data-status="online" data-username="Alice">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="3" data-status="online" data-username="Alice">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alice<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="4" data-status="offline" data-username="Alia">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="4" data-status="offline" data-username="Alia">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alia<small class="d-block text-muted">10 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="5" data-status="offline" data-username="Suzen">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="5" data-status="offline" data-username="Suzen">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Suzen<small class="d-block text-muted">15 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image ">
+					<div class="d-flex userlist-box" data-id="1" data-status="online" data-username="Josephin Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image ">
 							<div class="live-status">3</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Josephin Doe<small class="d-block text-c-green">Typing . . </small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="2" data-status="online" data-username="Lary Doe">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-2.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Lary Doe<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="3" data-status="online" data-username="Alice">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="3" data-status="online" data-username="Alice">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-3.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alice<small class="d-block text-c-green">online</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="4" data-status="offline" data-username="Alia">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.jpg" alt="Generic placeholder image">
+					<div class="d-flex userlist-box" data-id="4" data-status="offline" data-username="Alia">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-1.png" alt="Generic placeholder image">
 							<div class="live-status">1</div>
 						</a>
-						<div class="media-body">
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Alia<small class="d-block text-muted">10 min ago</small></h6>
 						</div>
 					</div>
-					<div class="media userlist-box" data-id="5" data-status="offline" data-username="Suzen">
-						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body">
+					<div class="d-flex userlist-box" data-id="5" data-status="offline" data-username="Suzen">
+						<a class="media-left" href="#!"><img class="media-object img-radius" src="assets/images/user/avatar-4.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1">
 							<h6 class="chat-header">Suzen<small class="d-block text-muted">15 min ago</small></h6>
 						</div>
 					</div>
@@ -336,9 +336,9 @@
 		<div class="h-list-body">
 			<div class="main-chat-cont scroll-div">
 				<div class="main-friend-chat">
-					<div class="media chat-messages">
-						<a class="media-left photo-table" href="#!"><img class="media-object img-radius img-radius m-t-5" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body chat-menu-content">
+					<div class="d-flex chat-messages">
+						<a class="media-left photo-table" href="#!"><img class="media-object img-radius img-radius m-t-5" src="assets/images/user/avatar-2.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1 chat-menu-content">
 							<div class="">
 								<p class="chat-cont">hello Datta! Will you tell me something</p>
 								<p class="chat-cont">about yourself?</p>
@@ -346,17 +346,17 @@
 							<p class="chat-time">8:20 a.m.</p>
 						</div>
 					</div>
-					<div class="media chat-messages">
-						<div class="media-body chat-menu-reply">
+					<div class="d-flex chat-messages">
+						<div class="flex-grow-1 chat-menu-reply">
 							<div class="">
 								<p class="chat-cont">Ohh! very nice</p>
 							</div>
 							<p class="chat-time">8:22 a.m.</p>
 						</div>
 					</div>
-					<div class="media chat-messages">
-						<a class="media-left photo-table" href="#!"><img class="media-object img-radius img-radius m-t-5" src="assets/images/user/avatar-2.jpg" alt="Generic placeholder image"></a>
-						<div class="media-body chat-menu-content">
+					<div class="d-flex chat-messages">
+						<a class="media-left photo-table" href="#!"><img class="media-object img-radius img-radius m-t-5" src="assets/images/user/avatar-2.png" alt="Generic placeholder image"></a>
+						<div class="flex-grow-1 chat-menu-content">
 							<div class="">
 								<p class="chat-cont">can you help me?</p>
 							</div>
